@@ -1,0 +1,325 @@
+@media (max-width: 1024px) {
+    h2 {
+        font-size: 28px;
+    }
+
+    .addresh--G3H6T4 h5 {
+        font-size: 12px;
+    }
+
+    .sub--header .ant-input-affix-wrapper {
+        width: 65%;
+    }
+
+    .sticky-header {
+        width: 973px !important;
+        transform: translateX(0%) !important;
+    }
+
+    .left-content h1 {
+        font-size: 58px;
+    }
+
+    .contact--btn,
+    .request--brn {
+        width: auto;
+    }
+
+    .ant-carousel .slick-prev {
+        left: -500px;
+    }
+
+    .hero--bg {
+        overflow: hidden;
+    }
+
+    .iron--box--card h3 {
+        font-size: 24px;
+        margin-bottom: 7px;
+    }
+
+    .iro--ore--fines {
+        background-position: center;
+    }
+
+    .new--arrivals .card--body h5 {
+        font-size: 18px;
+    }
+
+    .new--arrivals .card--body p {
+        font-size: 12px;
+        line-height: 25px;
+    }
+
+    .new--arrivals .ant-card-body del {
+        font-size: 13px;
+    }
+
+    .experience h6 {
+        font-size: 38px;
+        line-height: 42px;
+    }
+
+    .best--product .experience {
+        height: 285px !important;
+        margin: 0;
+        border-radius: 10px;
+    }
+
+    .best--product .products--bg {
+        height: 291px !important;
+    }
+
+    .best--product .product--item {
+        height: 135px !important;
+    }
+
+    .new--arrivals .card--body ul li svg {
+        font-size: 13px !important;
+    }
+
+    .ant-card {
+        height: 437px !important;
+    }
+
+    .discount-price {
+        font-size: 13px;
+    }
+
+    .best--product .card--body h5 {
+        font-size: 14px;
+    }
+
+    .mob-view .contact--btn,
+    .request--brn {
+        width: 44%;
+        font-size: 10px;
+    }
+
+    .new--arrivals .ant-card-body .discountedPrice {
+        font-size: 12px;
+    }
+
+    .mob-view .ant-card {
+        height: 341px !important;
+    }
+
+    .mob--h6ff6d {
+        height: 310px !important;
+    }
+
+    .offer--h6ff6d {
+
+        transform: translate(-50%, -53%);
+    }
+
+    .offer--h6ff6d h5 {
+        font-size: 24px;
+    }
+
+    .offer--h6ff6d h2 {
+        font-size: 42px;
+    }
+
+    .offer--h6ff6d h6 {
+        font-size: 22px;
+    }
+
+    .testimonial--box {
+        height: 260px;
+    }
+
+    .testimonial--box p {
+        font-size: 12px;
+    }
+
+    .user h5 {
+        font-size: 13px;
+    }
+
+    footer img {
+        width: 160px !important;
+    }
+
+    .footer--navigation p {
+        font-size: 11px;
+        line-height: 19px;
+    }
+
+    .footer--navigation .sos--icon li a span svg {
+        margin-top: 11px;
+    }
+
+    .footer--navigation ul li a {
+        font-size: 12px;
+        line-height: 31px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .sub--header {
+        display: none;
+    }
+
+    .left-content h5 {
+        font-size: 18px;
+    }
+
+    .left-content h1 {
+        font-size: 42px;
+    }
+
+    .sliderImage {
+        height: 220px !important;
+    }
+
+    .hero--bg {
+        height: 455px !important;
+        margin: -146px 0px 26px !important;
+        background-position: center !important;
+    }
+
+    .ant-carousel .slick-prev {
+        left: 10px;
+    }
+
+    .left-content {
+        padding-left: 0;
+    }
+
+    .hero-content {
+        padding: 210px 0px 0;
+    }
+
+    .right-content {
+        width: 52%;
+        right: 48px;
+        position: absolute;
+    }
+
+    .free--delivery img {
+        width: 37px !important;
+        height: 39px !important;
+        margin: 0 10px;
+    }
+
+    .free--delivery .css-dev-only-do-not-override-ut69n1 {
+        justify-content: center;
+    }
+
+    .iro--ore--fines {
+        height: 200px !important;
+    }
+
+    .iron--box--card h3 {
+        font-size: 17px;
+    }
+
+    .iron--box--card h5 {
+        font-size: 16px;
+    }
+
+    .iron--box--card svg {
+        font-size: 14px;
+    }
+
+    .iron--box--card p {
+        font-size: 14px;
+    }
+
+    .iron--box--card {
+        padding: 24px;
+        height: 218px;
+    }
+
+    .iron--box--card ul {
+        margin: 0;
+    }
+
+    .iron--box--card .contact--btn {
+        margin: 0;
+    }
+
+    .mob-view .contact--btn,
+    .request--brn {
+        font-size: 15px;
+    }
+
+    .new--arrivals h2 {
+        font-size: 24px;
+        margin: 35px 0 20px;
+    }
+
+    .best--product .ant-card {
+        width: 100% !important;
+    }
+
+    .best--product .product--item {
+        height: 210px !important;
+    }
+
+    .mob-view .ant-card {
+        height: 400px !important;
+    }
+
+    .testimonial--box {
+        height: 190px;
+    }
+
+    .new--arrivals .small--text {
+        line-height: 24px;
+        font-size: 15px;
+    }
+
+    .testimonials {
+        width: 95%;
+        margin: 22px auto;
+    }
+
+    footer img {
+        display: flex;
+        margin: 0 auto 30px !important;
+    }
+}
+
+@media (max-width: 600px) {
+
+    nav {
+        display: none !important;
+    }
+
+    .sliderImage {
+        display: none !important;
+    }
+
+    .ant-carousel .slick-prev,
+    .ant-carousel .slick-next {
+        display: none !important;
+    }
+
+    .left-content h1 {
+        font-size: 50px;
+    }
+
+    .ant-card {
+        width: 100% !important;
+    }
+
+    .offer--h6ff6d .contact--btn {
+        width: auto;
+    }
+
+    .new--arrivals .small--text {
+        width: 95%;
+    }
+
+    .copyright {
+        display: block;
+        text-align: center;
+    }
+
+    .copyright ul {
+        justify-content: center;
+    }
+}
